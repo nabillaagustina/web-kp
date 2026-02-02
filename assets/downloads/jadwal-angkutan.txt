@@ -1,0 +1,38 @@
+JADWAL ANGKUTAN UMUM PROVINSI RIAU
+DINAS PERHUBUNGAN PROVINSI RIAU
+
+TERMINAL PEKANBARU
+
+RUTE 1: PEKANBARU - DUMAI
+- Keberangkatan: Setiap 2 jam (06:00 - 18:00)
+- Tarif: Rp 50.000
+- Lama Perjalanan: 3-4 jam
+
+RUTE 2: PEKANBARU - BENGKALIS
+- Keberangkatan: Setiap 3 jam (07:00 - 19:00)
+- Tarif: Rp 40.000
+- Lama Perjalanan: 2-3 jam
+
+RUTE 3: PEKANBARU - SIAK
+- Keberangkatan: Setiap 1 jam (05:00 - 21:00)
+- Tarif: Rp 25.000
+- Lama Perjalanan: 1-1.5 jam
+
+TERMINAL BATAM
+
+RUTE 1: BATAM - TANJUNGPINANG
+- Keberangkatan: Setiap 30 menit (06:00 - 22:00)
+- Tarif: Rp 15.000
+- Lama Perjalanan: 1 jam
+
+RUTE 2: BATAM - PEKANBARU (via Ferry)
+- Keberangkatan: 3x sehari (08:00, 14:00, 20:00)
+- Tarif: Rp 150.000
+- Lama Perjalanan: 8-10 jam
+
+INFORMASI TAMBAHAN:
+- Jadwal dapat berubah sewaktu-waktu
+- Pastikan kondisi kesehatan sebelum berangkat
+- Bawa dokumen identitas
+
+UNTUK INFO TERUPDATE: Hubungi Terminal terdekat atau aplikasi mobile Dishub Riau
